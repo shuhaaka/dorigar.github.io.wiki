@@ -1,4 +1,4 @@
-<article class="page">
+
     <header class="entry-header">
         <h1 class="entry-title">Политика конфиденциальности</h1>
     </header>
@@ -113,4 +113,3 @@
         </ol>
 
     </div>
-</article>
